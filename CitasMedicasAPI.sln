@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CitasMedicasAPI", "CitasMedicasAPI.csproj", "{BF04B99E-EC5F-4489-9083-3CC789CFA2D0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF04B99E-EC5F-4489-9083-3CC789CFA2D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF04B99E-EC5F-4489-9083-3CC789CFA2D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF04B99E-EC5F-4489-9083-3CC789CFA2D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF04B99E-EC5F-4489-9083-3CC789CFA2D0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FEACEBE4-4EDE-41D5-BDF4-9B2970CECFD4}
+	EndGlobalSection
+EndGlobal
